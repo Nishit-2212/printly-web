@@ -1,8 +1,16 @@
 {
   "name": "printly-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Browser client for Printly, the local print service: TSPL labels and PDF documents straight from a web app, with no QZ Tray, no certificate and no signing.",
-  "keywords": ["printly", "printing", "tspl", "label", "thermal", "pdf", "qz-tray"],
+  "keywords": [
+    "printly",
+    "printing",
+    "tspl",
+    "label",
+    "thermal",
+    "pdf",
+    "qz-tray"
+  ],
   "license": "MIT",
   "author": "Jagdushah",
   "repository": {
@@ -26,7 +34,11 @@
     },
     "./package.json": "./package.json"
   },
-  "files": ["src", "types", "README.md"],
+  "files": [
+    "src",
+    "types",
+    "README.md"
+  ],
   "peerDependencies": {
     "react": ">=17"
   },
