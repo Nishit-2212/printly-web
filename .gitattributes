@@ -1,0 +1,3 @@
+# Normalise to LF in the repository. Without this, a Windows clone commits CRLF back
+# and every line of every file shows as changed to anyone working on Linux or macOS.
+* text=auto eol=lf
